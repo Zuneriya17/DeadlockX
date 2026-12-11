@@ -84,12 +84,3 @@ Project Links
 ### Project Purpose
 
 This project was developed as an Operating Systems simulation project to provide a practical understanding of deadlock detection, resource allocation, process execution, and deadlock recovery.
-Screenshots
-
-Homepage
-
-Simulator
-
-Resource Allocation Graph
-
-Learn
