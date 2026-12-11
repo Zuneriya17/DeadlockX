@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme {
+  --color-crimson-bg: #100A0D;
+  --color-crimson-sidebar: #160E13;
+  --color-crimson-card: #24151C;
+  --color-crimson-card-alt: #321C26;
+  --color-crimson-primary: #E11D48;
+  --color-crimson-secondary: #FB7185;
+  --color-crimson-highlight: #F59E0B;
+  --color-crimson-text: #FFF1F2;
+  --color-crimson-muted: #A99AA0;
+  --color-crimson-border: #48232F;
+  --color-status-completed: #34D399;
+  --color-status-deadlocked: #FB7185;
+  --color-status-waiting: #FBBF24;
+  --color-node-resource: #38BDF8;
+
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background-color: #100A0D;
+    color: #FFF1F2;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #100A0D;
+    color: #FFF1F2;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Subtle technical grid background utility */
+.bg-crimson-grid {
+  background-image:
+    linear-gradient(to right, rgba(72, 35, 47, 0.25) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(72, 35, 47, 0.25) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Subtle crimson dot matrix for graph/schematic surfaces */
+.bg-crimson-dots {
+  background-image: radial-gradient(rgba(169, 154, 160, 0.18) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #100A0D;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #321C26;
+  border-radius: 9999px;
+  border: 1px solid #48232F;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #48232F;
+}
+
+/* React Flow dark theme styling for DeadlockX */
+.deadlockx-flow .react-flow__controls {
+  background: #24151C;
+  border: 1px solid #48232F;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+}
+
+.deadlockx-flow .react-flow__controls-button {
+  background: #24151C;
+  border-bottom: 1px solid #48232F;
+  color: #FFF1F2;
+  fill: #FFF1F2;
+  width: 32px;
+  height: 32px;
+}
+
+.deadlockx-flow .react-flow__controls-button:hover {
+  background: #321C26;
+  color: #FB7185;
+  fill: #FB7185;
+}
+
+.deadlockx-flow .react-flow__controls-button:last-child {
+  border-bottom: none;
+}
+
+.deadlockx-flow .react-flow__attribution {
+  background: rgba(22, 14, 19, 0.75);
+  color: #A99AA0;
+  border-top-left-radius: 0.5rem;
+  font-size: 10px;
+}
+
+.deadlockx-flow .react-flow__attribution a {
+  color: #A99AA0;
+}
