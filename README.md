@@ -1,6 +1,6 @@
-DeadlockX
+# DeadlockX
 
-Interactive Deadlock Detection & Recovery Simulator
+## Interactive Deadlock Detection & Recovery Simulator
 
 DeadlockX is an interactive Operating Systems simulator that demonstrates deadlock detection and recovery in systems with multiple instances of resource types.
 
