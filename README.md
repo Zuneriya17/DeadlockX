@@ -8,8 +8,7 @@ It allows users to configure processes and resources, execute the deadlock detec
 
 Live Demo
 
-Website: https://deadlockx.vercel.app
-
+Website: https://deadlockx-sage.vercel.app/
 ### Problem Statement
 
 Deadlocks are an important concept in Operating Systems. Understanding how processes compete for resources, enter deadlock states, and recover from them can be difficult through theory alone.
@@ -78,7 +77,7 @@ The production files will be generated in the dist directory.
 
 Project Links
 
-* Live Application: https://deadlockx.vercel.app
+* Live Application: https://deadlockx-sage.vercel.app/
 * GitHub Repository: https://github.com/Zuneriya17/DeadlockX
 
 ### Project Purpose
