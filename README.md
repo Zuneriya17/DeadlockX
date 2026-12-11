@@ -10,13 +10,13 @@ Live Demo
 
 Website: https://deadlockx.vercel.app
 
-Problem Statement
+### Problem Statement
 
 Deadlocks are an important concept in Operating Systems. Understanding how processes compete for resources, enter deadlock states, and recover from them can be difficult through theory alone.
 
 DeadlockX provides an interactive environment to visualize and understand these concepts through practical simulation.
 
-Features
+### Features
 
 * Manual Configuration: Configure the number of processes, resource types, resource instances, Allocation matrix, and Request matrix.
 * Deadlock Detection: Detect deadlocked processes using the standard Deadlock Detection Algorithm.
@@ -25,7 +25,7 @@ Features
 * Deadlock Recovery: Terminate a selected deadlocked process, release its allocated resources, and rerun detection.
 * Simulation Results: View whether the system is deadlocked and which processes can complete.
 
-Algorithm Used
+### Algorithm Used
 
 DeadlockX implements the Deadlock Detection Algorithm for multiple instances of resource types.
 
@@ -41,7 +41,7 @@ The algorithm repeatedly finds an unfinished process whose outstanding request c
 
 Processes that remain unfinished after no further progress can be made are identified as deadlocked, excluding processes already marked as terminated.
 
-Technology Stack
+### Technology Stack
 
 * React
 * Vite
@@ -56,7 +56,7 @@ Prerequisites
 * Node.js
 * npm
 
-Installation
+### Installation
 
 1. Clone the repository:
     git clone https://github.com/Zuneriya17/DeadlockX.git
@@ -81,6 +81,6 @@ Project Links
 * Live Application: https://deadlockx.vercel.app
 * GitHub Repository: https://github.com/Zuneriya17/DeadlockX
 
-Project Purpose
+### Project Purpose
 
 This project was developed as an Operating Systems simulation project to provide a practical understanding of deadlock detection, resource allocation, process execution, and deadlock recovery.
